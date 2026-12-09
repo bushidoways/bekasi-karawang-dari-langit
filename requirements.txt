@@ -1,0 +1,8 @@
+# Jalur cepat: cukup ini untuk menjalankan analisis dari CSV yang sudah di-commit
+pandas>=2.2
+numpy>=1.26
+scipy>=1.11
+scikit-learn>=1.4
+folium>=0.16
+matplotlib>=3.8
+pytest>=8
