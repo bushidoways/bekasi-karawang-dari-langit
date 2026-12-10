@@ -1,4 +1,4 @@
 # Jalur penuh: hanya untuk notebook 00-03 yang menarik data dari Google Earth Engine
 -r requirements.txt
 earthengine-api>=1.0
-geopandas>=0.14
+geopandas>=1.0  # union_all() di src/batas.py butuh 1.0+
